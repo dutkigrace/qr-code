@@ -1,0 +1,41 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: hsl(212, 45%, 89%);
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    margin-top: 100px;
+    font-family: outfit;
+}
+.qr-body{
+     background-color: white;
+    width: 290px;
+    height:400px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    gap: 20px;
+
+}
+.main-image{
+border-radius: 20px;
+overflow: hidden;
+width: 290px;
+height:250px;
+background-image: url("image-qr-code.png");
+background-position: center;
+background-size: contain;
+}
+.heading{
+    font-weight: 700;
+    font-size: larger;
+}
+.text{
+    font-weight: 400;
+    font-size: 15px;
+    color: hsl(216, 15%, 48%);
+}

@@ -12,7 +12,7 @@ body{
 }
 .qr-body{
      background-color: white;
-    width: 290px;
+    width: 250px;
     height:400px;
     border-radius: 20px;
     display: flex;
@@ -24,7 +24,7 @@ body{
 .main-image{
 border-radius: 20px;
 overflow: hidden;
-width: 290px;
+width: 250px;
 height:250px;
 background-image: url("image-qr-code.png");
 background-position: center;
